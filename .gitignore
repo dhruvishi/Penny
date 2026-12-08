@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+data/raw/
+public/tesseract/
+penny-source.zip
+*.traineddata
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+.env

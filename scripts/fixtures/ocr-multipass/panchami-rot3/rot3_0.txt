@@ -1,0 +1,23 @@
+FANCY {AM   GARDEN
+Uate : 23/10/26    Bill No. : 42601
+F.No.: 2        Emp. No. : 1
+Particulars         Qty Rate Amount
+TEA                1 3 3
+PANI PURI           1 70    70
+ODAHI PURI           1  80    80
+MASALA DOSA          1 95    95
+COLD COFFEE            1 80     80
+BUTTER FRUIT MILKSHAKE 1  100    100
+BUTTER MASALA DODSA      1 115     115
+RAVA MASALA DOSA        1 115     115
+RAVA ONION DOSA        1 115    115
+RAVA ONION MASALA DOSA 1 125     125
+OREC MILKSHAKE          1 90      a0
+GHEE PUDI MASALA DOSA 1 125     125
+Prices incl. of taxes as summarized
+Rs 1145 includes CGST @2.5% Rs 27.26
+Rs 1145 includes SGST 82.5% Rs 27.26
+12/12           Total :         1145
+| GSTIN.29AKBPA1755B1ZR      (07:11 PH)
+£.&0.E.     Thank You      Visit Again
+SERVICE HALL

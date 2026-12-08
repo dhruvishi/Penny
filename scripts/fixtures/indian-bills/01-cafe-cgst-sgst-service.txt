@@ -1,0 +1,20 @@
+CHAI & CHAOS CAFE
+Shop 4, Indiranagar 100ft Rd, Bengaluru
+GSTIN: 29ABCDE1234F1Z5
+FSSAI: 11221333000123
+Bill No: 4471   Table: 7   Covers: 4
+Date: 05/12/2026  Time: 13:10
+Item                 Qty   Rate    Amount
+Truffle Fries          1  380.00   380.00
+Pesto Pasta            1  520.00   520.00
+Margherita Pizza       1  610.00   610.00
+Iced Matcha            1  290.00   290.00
+Cold Coffee            2  220.00   440.00
+Sub Total                         2240.00
+Service Charge @10%                224.00
+CGST @2.5%                          61.60
+SGST @2.5%                          61.60
+Round Off                           -0.20
+Grand Total                       2587.00
+Paid via UPI                      2587.00
+Thank you! Visit again :)

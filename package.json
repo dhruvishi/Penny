@@ -1,0 +1,38 @@
+{
+  "name": "penny",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "gen:data": "python3 scripts/build_demo_data.py data/raw/upi_transactions_2024.csv",
+    "test:receipts": "node scripts/eval_receipts.ts && node scripts/eval_receipts.ts scripts/fixtures/indian-bills && node scripts/eval_receipts.ts scripts/fixtures/ocr-noisy",
+    "test:split": "node scripts/test_split.ts",
+    "postinstall": "node scripts/copy-tesseract.mjs",
+    "test:scan": "node scripts/test_scan.ts",
+    "test": "node scripts/test_split.ts && node scripts/test_scan.ts && npm run -s test:receipts"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource/archivo-black": "^5.3.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "framer-motion": "^15.0.1",
+    "html-to-image": "^1.11.13",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  },
+  "type": "module"
+}

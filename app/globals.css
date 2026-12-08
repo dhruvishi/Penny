@@ -1,0 +1,169 @@
+@import "tailwindcss";
+@import "@fontsource/archivo-black";
+@import "@fontsource-variable/bricolage-grotesque";
+
+@theme {
+  --color-ink: #141414;
+  --color-cream: #fff6e4;
+  --color-paper: #fffdf7;
+  --color-lime: #b8f25b;
+  --color-pink: #ff90e8;
+  --color-lilac: #c9a7ff;
+  --color-butter: #ffe066;
+  --color-gold: #ffd43b;
+  --color-sky: #8fd3ff;
+  --color-tangerine: #ff9f5a;
+  --color-mint: #7ee0b5;
+  --color-cherry: #ff5d5d;
+
+  --font-display: "Archivo Black", system-ui, sans-serif;
+  --font-sans: "Bricolage Grotesque Variable", system-ui, sans-serif;
+
+  --shadow-brut: 4px 4px 0 0 #141414;
+  --shadow-brut-sm: 2px 2px 0 0 #141414;
+  --shadow-brut-lg: 6px 6px 0 0 #141414;
+}
+
+html,
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+/* ---------- neo-brutalist building blocks ---------- */
+@layer components {
+  .brut {
+    border: 2.5px solid var(--color-ink);
+    box-shadow: var(--shadow-brut);
+    border-radius: 18px;
+  }
+  .brut-sm {
+    border: 2px solid var(--color-ink);
+    box-shadow: var(--shadow-brut-sm);
+    border-radius: 12px;
+  }
+  .press {
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+  .press:active {
+    transform: translate(3px, 3px);
+    box-shadow: 0 0 0 0 var(--color-ink);
+  }
+  .display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    line-height: 0.95;
+  }
+  .label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .dots {
+    background-image: radial-gradient(rgba(20, 20, 20, 0.13) 1.2px, transparent 1.2px);
+    background-size: 16px 16px;
+  }
+  .stripes {
+    background-image: repeating-linear-gradient(-45deg, rgba(20, 20, 20, 0.9) 0 2px, transparent 2px 9px);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}
+
+/* ---------- Penny ---------- */
+@keyframes penny-bob {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  50% { transform: translateY(-6px) scale(0.985, 1.015); }
+}
+@keyframes penny-shadow {
+  0%, 100% { transform: scaleX(1); opacity: 0.14; }
+  50% { transform: scaleX(0.86); opacity: 0.09; }
+}
+@keyframes penny-hop {
+  0%, 100% { transform: translateY(0) scale(1.04, 0.96); }
+  40% { transform: translateY(-22px) scale(0.96, 1.05); }
+  60% { transform: translateY(-22px) scale(0.97, 1.04); }
+}
+@keyframes penny-shake {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  20% { transform: translateX(-3px) rotate(-2deg); }
+  40% { transform: translateX(3px) rotate(2deg); }
+  60% { transform: translateX(-2px) rotate(-1deg); }
+  80% { transform: translateX(2px) rotate(1deg); }
+}
+@keyframes penny-boing {
+  0% { transform: scale(1, 1); }
+  20% { transform: scale(1.12, 0.86); }
+  45% { transform: scale(0.92, 1.1) translateY(-10px); }
+  70% { transform: scale(1.04, 0.97); }
+  100% { transform: scale(1, 1); }
+}
+@keyframes penny-wave-r {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(26deg); }
+}
+@keyframes penny-sway-l {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(6deg); }
+}
+@keyframes penny-sway-r {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-6deg); }
+}
+@keyframes penny-fidget {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  75% { transform: rotate(-5deg); }
+}
+@keyframes penny-panic {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}
+@keyframes penny-sprout {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(5deg); }
+}
+@keyframes penny-sweat {
+  0% { transform: translateY(-4px); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(14px); opacity: 0; }
+}
+@keyframes penny-gasp {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15, 0.9); }
+}
+@keyframes penny-confetti {
+  0% { transform: translateY(0) rotate(0); }
+  100% { transform: translateY(16px) rotate(40deg); }
+}
+
+.penny-bob { animation: penny-bob 2.6s ease-in-out infinite; }
+.penny-hop { animation: penny-hop 0.7s cubic-bezier(0.3, 0, 0.3, 1) infinite; }
+.penny-shake { animation: penny-shake 0.35s linear infinite; }
+.penny-shadow { animation: penny-shadow 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.penny-boing { animation: penny-boing 0.55s cubic-bezier(0.3, 0, 0.3, 1); }
+.penny-sprout { animation: penny-sprout 3.2s ease-in-out infinite; }
+.penny-arm-wave-r { animation: penny-wave-r 0.9s ease-in-out infinite; }
+.penny-arm-sway-l { animation: penny-sway-l 2.6s ease-in-out infinite; }
+.penny-arm-sway-r { animation: penny-sway-r 2.6s ease-in-out infinite; }
+.penny-arm-fidget-l, .penny-arm-fidget-r { animation: penny-fidget 0.6s ease-in-out infinite; }
+.penny-arm-panic-l { animation: penny-panic 0.28s linear infinite; }
+.penny-arm-panic-r { animation: penny-panic 0.28s linear infinite reverse; }
+.penny-arm-party-l { animation: penny-panic 0.7s ease-in-out infinite; }
+.penny-arm-party-r { animation: penny-panic 0.7s ease-in-out infinite reverse; }
+.penny-sweat { animation: penny-sweat 1.4s ease-in infinite; }
+.penny-gasp { animation: penny-gasp 0.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.penny-confetti > * { animation: penny-confetti 0.9s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+.penny-confetti > *:nth-child(2n) { animation-delay: -0.4s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .penny *, .penny { animation: none !important; }
+}
